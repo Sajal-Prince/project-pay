@@ -1,4 +1,4 @@
-package com.projectpay.dto;
+package org.projectpay.dtos;
 
 public class TransactionPayloadDTO {
     private Long userId;

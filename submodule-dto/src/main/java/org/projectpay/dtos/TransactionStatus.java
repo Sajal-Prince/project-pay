@@ -1,6 +1,5 @@
-package com.projectpay.dto.dtos;
-
-import com.projectpay.dto.enums.Status;
+package org.projectpay.dtos;
+import org.projectpay.enums.Status;
 
 public class TransactionStatus {
     private Long userId;

@@ -1,4 +1,4 @@
-package com.projectpay.dto.dtos;
+package org.projectpay.dtos;
 
 public class TransactionDTO {
     private String transactionId;
