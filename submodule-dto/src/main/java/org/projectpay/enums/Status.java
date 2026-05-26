@@ -1,4 +1,4 @@
-package com.projectpay.dto.enums;
+package org.projectpay.enums;
 
 public enum Status {
     PENDING,
